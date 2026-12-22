@@ -1,22 +1,21 @@
 ![Windneiro — Backend and systems developer](./assets/header.svg)
 
-**[Portfolio ↗](https://windneiro.windernode.com/)** &nbsp; · &nbsp; **[Telegram ↗](https://t.me/Windneiro)** &nbsp; · &nbsp; [Try Windernode Forms](https://forms.windernode.com/)
+**[Portfolio](https://windneiro.windernode.com/)** &nbsp; · &nbsp; **[Telegram](https://t.me/Windneiro)** &nbsp; · &nbsp; [Try Windernode Forms](https://forms.windernode.com/)
 
-I build backend services, monitoring tools, and Telegram bots. I like working on both ends of a system, from the Rust agent running on a server to the dashboard that tells you how it’s doing.
+I build backend services, server monitoring tools, and desktop apps. Most of my work combines Node.js services with Rust agents or Vue interfaces.
 
 ## Selected projects
 
-**[Windernode Forms ↗](https://forms.windernode.com/features)** &nbsp; `Web app`
-
-Build a survey or quiz from a template, write your own questions, or draft them with AI. Export responses as CSV, XLS, or JSON.
-
-**Windernode Monitoring** &nbsp; `Rust` `Node.js` `WebSockets`
-
-Track multiple servers in one dashboard. A Rust agent on each host streams metrics to a Node.js service through an SSH tunnel.
-
-**Company lookup** &nbsp; `Telegram` `Automation`
-
-Search for a business on a map and get its public registry records in the same workflow. I built this to cut out repetitive lookups when researching leads.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="./assets/forms.svg" width="32" height="32" alt=""><br><strong><a href="https://forms.windernode.com/features">Windernode Forms</a></strong><p>Create surveys and quizzes from templates or AI drafts. Export responses as CSV, XLS, or JSON.</p><code>Web app</code> <code>Forms</code></td>
+<td width="50%" valign="top"><img src="./assets/monitor.svg" width="32" height="32" alt=""><br><strong>Windernode Monitoring</strong><p>Track multiple servers in one dashboard. Rust agents stream metrics over WebSockets through SSH tunnels.</p><code>Rust</code> <code>Node.js</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="./assets/lookup.svg" width="32" height="32" alt=""><br><strong>Company Lookup</strong><p>Find a company on a map and pull its public registry records into the same view for lead research.</p><code>Telegram</code> <code>Automation</code></td>
+<td width="50%" valign="top"><img src="./assets/editor.svg" width="32" height="32" alt=""><br><strong>Text Editor</strong><p>Edit Markdown and preview it side by side. Jump between headings using the built-in outline.</p><code>Desktop</code> <code>Markdown</code></td>
+</tr>
+</table>
 
 ## Tools I use
 
@@ -25,6 +24,12 @@ Search for a business on a map and get its public registry records in the same w
 **Services** · Node.js, Elixir/OTP &nbsp; **Systems** · Rust, Zig &nbsp; **Web** · Vue 3, Vite  
 **Storage** · MariaDB, SQLite, Cassandra
 
+## GitHub
+
+[**8** public repositories](https://github.com/windneiro?tab=repositories) &nbsp; · &nbsp; [**7** followers](https://github.com/windneiro?tab=followers) &nbsp; · &nbsp; [**4** following](https://github.com/windneiro?tab=following)
+
+<sub>Snapshot · 22 Dec 2026</sub>
+
 ---
 
-**Available for freelance work.** [Tell me about your project on Telegram ↗](https://t.me/Windneiro)
+**Available for freelance work.** [Tell me about your project on Telegram](https://t.me/Windneiro)
