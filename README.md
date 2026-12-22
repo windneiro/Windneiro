@@ -1,130 +1,30 @@
-<div align="center">
+![Windneiro — Backend and systems developer](./assets/header.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&text=Windneiro&theme=tokyonight&height=200&fontSize=70" width="100%" />
+**[Portfolio ↗](https://windneiro.windernode.com/)** &nbsp; · &nbsp; **[Telegram ↗](https://t.me/Windneiro)** &nbsp; · &nbsp; [Try Windernode Forms](https://forms.windernode.com/)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Windneiro&label=Profile%20Views&color=6366f1&style=for-the-badge&labelColor=1e1e2e" alt="Views" />
-  <img src="https://img.shields.io/badge/Status-Coding%20at%20Light%20Speed-10b981?style=for-the-badge&logo=speedtest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-High%20Performance%20Systems-8b5cf6?style=for-the-badge&logo=rocket&logoColor=white" />
-</p>
+I build backend services, monitoring tools, and Telegram bots. I like working on both ends of a system, from the Rust agent running on a server to the dashboard that tells you how it’s doing.
 
-<br/>
+## Selected projects
 
-<div align="center">
-  <table width="100%" style="border-collapse: separate; border-spacing: 20px;">
-    <tr>
-      <td width="50%" valign="top">
-        <div style="background: linear-gradient(145deg, #1e1e2e, #2d2d44); padding: 25px; border-radius: 20px; border-left: 4px solid #70a5fd; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
-          <h3 align="left" style="color: #70a5fd; margin-top: 0;">🚀 Core Expertise</h3>
-          <ul align="left" style="color: #cdd6f4;">
-            <li><b>🏗 Architecture:</b> Scalable backend & distributed systems</li>
-            <li><b>⚡ Performance:</b> Systems programming via Rust & Elixir</li>
-            <li><b>🤖 Automation:</b> Advanced Telegram bot infrastructure</li>
-            <li><b>🎨 Interface:</b> Modern reactive UI (Vue 3 + Vite)</li>
-            <li><b>🔗 Concurrency:</b> BEAM/OTP ecosystem mastery</li>
-          </ul>
-        </div>
-      </td>
-      <td width="50%" valign="top">
-        <div style="background: linear-gradient(145deg, #1e1e2e, #2d2d44); padding: 25px; border-radius: 20px; border-left: 4px solid #bf91f3; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
-          <h3 align="left" style="color: #bf91f3; margin-top: 0;">🎯 2026 Roadmap</h3>
-          <ul align="left" style="color: #cdd6f4;">
-            <li>Optimization of distributed <b>Cassandra</b> clusters</li>
-            <li>Open source contributions to <b>BEAM/OTP</b> ecosystem</li>
-            <li>Advanced memory management research in <b>Rust</b></li>
-            <li>Deployment of high-concurrency production systems</li>
-            <li>Performance optimization patterns research</li>
-          </ul>
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
+**[Windernode Forms ↗](https://forms.windernode.com/features)** &nbsp; `Web app`
 
-<br/>
+Build a survey or quiz from a template, write your own questions, or draft them with AI. Export responses as CSV, XLS, or JSON.
 
-<h2 align="center" style="color: #70a5fd;">🛠 Tech Stack</h2>
+**Windernode Monitoring** &nbsp; `Rust` `Node.js` `WebSockets`
 
-<div align="center">
-  <table width="100%" style="border-collapse: separate; border-spacing: 15px;">
-    <tr>
-      <td align="center" width="33%">
-        <div style="background: rgba(112, 165, 253, 0.05); padding: 20px; border-radius: 15px; border: 1px solid rgba(112, 165, 253, 0.2);">
-          <strong style="color: #70a5fd;">Frontend & UI</strong><br/><br/>
-          <img src="https://img.shields.io/badge/VUE.JS-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/BOOTSTRAP-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=2c3e50" />
-        </div>
-      </td>
-      <td align="center" width="33%">
-        <div style="background: rgba(191, 145, 243, 0.05); padding: 20px; border-radius: 15px; border: 1px solid rgba(191, 145, 243, 0.2);">
-          <strong style="color: #bf91f3;">Backend & Data</strong><br/><br/>
-          <img src="https://img.shields.io/badge/ELIXIR-4B275F?style=for-the-badge&logo=elixir&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/CASSANDRA-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/MARIADB-003545?style=for-the-badge&logo=mariadb&logoColor=white&labelColor=2c3e50" />
-        </div>
-      </td>
-      <td align="center" width="33%">
-        <div style="background: rgba(244, 114, 182, 0.05); padding: 20px; border-radius: 15px; border: 1px solid rgba(244, 114, 182, 0.2);">
-          <strong style="color: #f472b6;">Systems & Desktop</strong><br/><br/>
-          <img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/ZIG-F7A41D?style=for-the-badge&logo=zig&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/SQLITE-07405E?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=2c3e50" /><br/>
-          <img src="https://img.shields.io/badge/FONT_AWESOME-33D17A?style=for-the-badge&logo=font-awesome&logoColor=white&labelColor=2c3e50" />
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
+Track multiple servers in one dashboard. A Rust agent on each host streams metrics to a Node.js service through an SSH tunnel.
 
-<br/>
+**Company lookup** &nbsp; `Telegram` `Automation`
 
-<div align="center" style="background: linear-gradient(135deg, rgba(112, 165, 253, 0.1), rgba(191, 145, 243, 0.1)); padding: 30px; border-radius: 20px; border: 1px solid rgba(112, 165, 253, 0.2); margin: 30px 0;">
-  <h3 style="color: #70a5fd; margin-top: 0;">🧬 Engineering Philosophy</h3>
-  <blockquote style="font-style: italic; color: #cdd6f4; border-left: 3px solid #bf91f3; padding-left: 20px;">
-    "Database selection is not a matter of habit, it's a matter of workload. Every system deserves architecture that matches its unique demands."
-  </blockquote>
-  
-  <div align="left" style="display: inline-block; margin-top: 20px;">
-    <p style="color: #cdd6f4;">
-      <span style="color: #70a5fd;">⚡ Bots:</span> Scalable Node.js architectures with event-driven design<br/>
-      <span style="color: #70a5fd;">⚡ Concurrency:</span> Leveraging Elixir's BEAM for massive connection handling<br/>
-      <span style="color: #70a5fd;">⚡ Storage:</span> Cassandra for Big Data, SQLite for simplicity, MariaDB for ACID<br/>
-      <span style="color: #70a5fd;">⚡ Native:</span> High-performance system tools in Rust and Zig
-    </p>
-  </div>
-</div>
+Search for a business on a map and get its public registry records in the same workflow. I built this to cut out repetitive lookups when researching leads.
 
-<br/>
+## Tools I use
 
-<h2 align="center" style="color: #70a5fd;">📊 GitHub Analytics</h2>
+<img src="./assets/nodedotjs.svg" width="26" height="26" alt="Node.js" title="Node.js"> &nbsp; <img src="./assets/rust.svg" width="26" height="26" alt="Rust" title="Rust"> &nbsp; <img src="./assets/zig.svg" width="26" height="26" alt="Zig" title="Zig"> &nbsp; <img src="./assets/elixir.svg" width="26" height="26" alt="Elixir" title="Elixir"> &nbsp; <img src="./assets/vuedotjs.svg" width="26" height="26" alt="Vue" title="Vue"> &nbsp; <img src="./assets/vite.svg" width="26" height="26" alt="Vite" title="Vite"> &nbsp; <img src="./assets/mariadb.svg" width="26" height="26" alt="MariaDB" title="MariaDB"> &nbsp; <img src="./assets/sqlite.svg" width="26" height="26" alt="SQLite" title="SQLite"> &nbsp; <img src="./assets/apachecassandra.svg" width="26" height="26" alt="Cassandra" title="Cassandra">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Windneiro&show_icons=true&theme=tokyonight&hide_border=true&title_color=70a5fd&icon_color=bf91f3&text_color=a9b1d6&bg_color=1a1b26&border_radius=20&include_all_commits=true&count_private=true" height="195" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Windneiro&layout=compact&theme=tokyonight&hide_border=true&title_color=70a5fd&text_color=a9b1d6&bg_color=1a1b26&border_radius=20&langs_count=10" height="200" style="vertical-align:top" />
-</p>
+**Services** · Node.js, Elixir/OTP &nbsp; **Systems** · Rust, Zig &nbsp; **Web** · Vue 3, Vite  
+**Storage** · MariaDB, SQLite, Cassandra
 
+---
 
-<br/>
-
-<div align="center">
-  <img width="840" src="https://github-readme-activity-graph.vercel.app/graph?username=Windneiro&theme=tokyonight&hide_border=true&area=true&custom_title=Code%20Contribution%20Graph&color=70a5fd&line=bf91f3&point=f472b6&bg_color=1a1b26&radius=20" />
-</div>
-
-<br/>
-
-<h2 align="center" style="color: #70a5fd;">📡 Connect With Me</h2>
-
-<div align="center">
-  <a href="https://t.me/Windneiro">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&label=Message%20me%20on%20Telegram&labelColor=1e1e2e" />
-  </a>
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,5,8,15,20,25&height=40&section=footer&animation=twinkling&width=100%" />
-
-</div>
+**Available for freelance work.** [Tell me about your project on Telegram ↗](https://t.me/Windneiro)
